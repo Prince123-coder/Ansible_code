@@ -1,0 +1,6 @@
+---
+- name: "PLAY1"
+  hosts: localhost
+  tasks:
+     - ansible.builtin.debug:
+          msg: "my name is prince"

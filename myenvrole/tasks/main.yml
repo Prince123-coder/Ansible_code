@@ -1,0 +1,15 @@
+---
+# tasks file for myenvrole
+- name: "print the name"
+  ansible.builtin.debug:
+     msg: "My name is prince mishra"
+
+
+- name: "print the age"
+  ansible.builtin.debug:
+     msg: "my father name is Vijay Prakash Mishra"
+
+- name: "print the varliabl"
+  ansible.builtin.debug:
+     var: x
+     

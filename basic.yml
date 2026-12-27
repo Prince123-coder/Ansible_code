@@ -1,0 +1,11 @@
+---
+- name: Learn Ansible Debug Module
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  tasks:
+    - name: Display a message
+      ansible.builtin.debug:
+        msg: "Hello Prince! Welcome to Ansible Automation"
+

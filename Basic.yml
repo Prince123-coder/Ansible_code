@@ -1,7 +1,0 @@
----
-- hosts: all
-  tasks:
-    - debug:
-        msg: "hello prince"
-    - debug:
-        msg: "currently running on this host: {{ inventory_hostname }}"
